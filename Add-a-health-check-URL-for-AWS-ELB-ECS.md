@@ -4,7 +4,7 @@ An Nginx solution is to add a `server` block configuration that listens on a pat
 
 Here is how we can add such a `server` block proxy-wide, such that it is evaluated before any VIRTUAL_HOST/port-specific settings:
 
-```
+```sh
 RUN { \
       [ COPY TEMPLATE SETTINGS HERE ]
       echo ' '; \
