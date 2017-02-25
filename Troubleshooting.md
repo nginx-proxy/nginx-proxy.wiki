@@ -4,6 +4,12 @@ Let's say the nginx-proxy container name is `nginxproxy`.
 
 ## Gather information
 
+### Get your versions 
+
+    docker version
+    docker-compose version  # if you are using docker-compose
+    docker images --format "{{.ID}}\t{{.Repository}}:{{.Tag}}" jwilder/nginx-proxy
+
 ### Extract the log
 
     docker logs nginxproxy
