@@ -25,3 +25,7 @@ Let's say the nginx-proxy container name is `nginxproxy`.
     docker exec nginxproxy nginx -s reload
 
 This will eventually provide an useful error message that is not provided in the container log.
+
+### Configuration file errors for nginx
+
+Make sure that you don't use quotes while declaring variables in `docker-compose.yml`. See [this issue](https://github.com/jwilder/nginx-proxy/issues/1183) if you are getting errors while parsing the generated nginx configuration file.
