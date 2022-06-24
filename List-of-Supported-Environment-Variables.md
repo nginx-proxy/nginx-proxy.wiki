@@ -22,6 +22,6 @@
 - `CERT_NAME` - *optional* - If your certificate(s) supports multiple domain names, use this variable to identify the certificate to be used. For example, a certificate for *.foo.com and *.bar.com could be named shared.crt and shared.key. A container running with VIRTUAL_HOST=foo.bar.com and CERT_NAME=shared will then use this shared cert.
 
 ## Nginx Proxy Container
-- `DEFAULT_HOST` - *optional* - Should containe the name of the host that non-matching requests get proxied to.
+- `DEFAULT_HOST` - *optional* - Should contain the name of the host that non-matching requests get proxied to.
 - `ENABLE_IPV6` - *optional* - Enables IPv6 support. Defaults to true.
 - `RESOLVERS` - *optional* - List of DNS resolvers for nginx.
