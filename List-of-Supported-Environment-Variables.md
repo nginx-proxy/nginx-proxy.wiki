@@ -25,3 +25,4 @@
 - `DEFAULT_HOST` - *optional* - Should contain the name of the host that non-matching requests get proxied to.
 - `ENABLE_IPV6` - *optional* - Enables IPv6 support. Defaults to true.
 - `RESOLVERS` - *optional* - List of DNS resolvers for nginx.
+- `DISABLE_ACCESS_LOGS` - *optional* - Disables the access logs of the Proxy Container (this does not affect other Container that are being proxied) 
