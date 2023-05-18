@@ -40,9 +40,4 @@ networks:
     name: proxy-net
     external: true
 
-volumes:
-  certs:
-  vhost:
-  html:
-  acme:
 ```
