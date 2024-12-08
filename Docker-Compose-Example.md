@@ -6,9 +6,7 @@ docker network create proxy-net
 
 Example of `docker-compose.yaml`
 
-```
-version: '3.9'
-
+```yaml
 services:
   proxy:
     container_name: proxy
