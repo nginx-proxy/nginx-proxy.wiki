@@ -25,7 +25,7 @@ Make sure you backup this folder and files as that contains your PKI with CA and
 
 3. **Generate the client public/private key pair:**
    * `docker run --rm -it -v ./data:/data theohbrothers/docker-easyrsa:latest build-client-full Bob nopass`
-   * Adjust the **Bob** in the command to match your prefered CN. You should create a unique keypair for easy client/user.
+   * Adjust the **Bob** in the command to match your prefered CN. You should create a unique keypair for each client/user.
    * Type the word 'yes' to continue.
    * By default easyrsa will use a validity date of 825 days. If you want to change this add `-e EASYRSA_CERT_EXPIRE=3650` in the command (3650 = 10 years).
    * Your **"Bob"** Client certificate and private key will be written to: `/data/pki/issued/Bob.crt` and `/data/pki/private/Bob.key`
