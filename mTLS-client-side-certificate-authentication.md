@@ -56,4 +56,6 @@ To make an existing certificate invalid (revoke) use this command:
 
 2. **Re-generate the Certificate Revocation List (CRL):**
    * `docker run --rm -it -v ./data:/data theohbrothers/docker-easyrsa:latest gen-crl`
+   * By default easyrsa will use a expire date of 180 days. Which means you have to recreate and republish the CRL file even if it's not changed, otherwise connections are not accepted. If you want to change the validity date add `-e EASYRSA_CRL_DAYS=3650` in the command (3650 = 10 years).
+You can parse the CRL for debugging purposes in the [pkitools.net CSR Reader](https://pkitools.net/pages/ca/csr.html).
    * Update this file in your nginx-proxy container so nginx is aware of the new revoked certificate and clients trying to use a revoked keypair are rejected.
